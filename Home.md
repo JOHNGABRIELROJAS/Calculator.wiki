@@ -46,7 +46,7 @@ Mitigation Strategies:
 * Rigorous Testing and Quality Assurance: Implement both automated and human testing frameworks to assure the accuracy, reliability, and performance of speech input/output functionalities.
 *Privacy and Security Measures: Provide clear and transparent privacy rules that outline how user data is gathered, utilized, and protected, and acquire users' explicit agreement for data processing operations.
 
-#Conclusion 
+# Conclusion 
 ***
 Finally, including speech input/output functions in a calculator application for people with impairments has the potential to significantly improve accessibility, usability, and inclusivity. However, this attempt brings with it a number of problems and hazards that must be carefully addressed in order to be successful.
 
